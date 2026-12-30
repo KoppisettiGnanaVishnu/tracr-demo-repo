@@ -8,7 +8,6 @@ A developer creates a Pull Request containing code with security issues.
 
 Tracr automatically:
 
-- Scans the changed files
 - Detects common security problems
 - Points to the exact line where an issue was found
 - Assigns severity and confidence
